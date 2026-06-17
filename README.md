@@ -4,7 +4,7 @@ A cybersecurity trust intelligence platform that evaluates URLs and other digita
 
 The platform produces:
 
-* Trust Score
+* TrustScore
 * Confidence Score
 * Risk Categories
 * Evidence Report
